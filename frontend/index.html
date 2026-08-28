@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Vaultora | Banking Management</title>
+
+    <!-- Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <main class="application">
+
+        <!-- =====================================
+             SIDEBAR
+        ====================================== -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-main">
+
+                <!-- BRAND -->
+
+                <div class="brand">
+
+                    <div class="brand-emblem">
+                        V
+                    </div>
+
+                    <div class="brand-text">
+
+                        <h1>Vaultora</h1>
+
+                        <p>
+                            PRIVATE BANKING
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NAVIGATION -->
+
+                <nav class="navigation">
+
+                    <p class="navigation-label">
+                        MAIN MENU
+                    </p>
+
+
+                    <button
+                        class="nav-item active"
+                        type="button"
+                        data-page="dashboard"
+                    >
+
+                        <span class="nav-icon">
+                            <span class="icon-grid">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                            </span>
+                        </span>
+
+                        <span>Overview</span>
+
+                    </button>
+
+
+                    <button
+                        class="nav-item maker-access"
+                        type="button"
+                        data-page="beneficiaries"
+                    >
+
+                        <span class="nav-icon">
+                            ♙
+                        </span>
+
+                        <span>Beneficiaries</span>
+
+                    </button>
+
+
+                    <button
+                        class="nav-item maker-access"
+                        type="button"
+                        data-page="transfers"
+                    >
+
+                        <span class="nav-icon">
+                            ↔
+                        </span>
+
+                        <span>Transfers</span>
+
+                    </button>
+
+
+                    <button
+                        class="nav-item checker-access"
+                        type="button"
+                        data-page="approvals"
+                    >
+
+                        <span class="nav-icon">
+                            ✓
+                        </span>
+
+                        <span>Approvals</span>
+
+                    </button>
+
+
+                    <p class="navigation-label management-label">
+                        MANAGEMENT
+                    </p>
+
+
+                    <button
+                        class="nav-item admin-access"
+                        type="button"
+                        data-page="authorization"
+                    >
+
+                        <span class="nav-icon">
+                            ◇
+                        </span>
+
+                        <span>Authorization</span>
+
+                    </button>
+
+
+                    <button
+                        class="nav-item"
+                        type="button"
+                        data-page="history"
+                    >
+
+                        <span class="nav-icon">
+                            ◷
+                        </span>
+
+                        <span>Activity</span>
+
+                    </button>
+
+                </nav>
+
+            </div>
+
+
+            <!-- SIDEBAR FOOTER -->
+
+            <div class="sidebar-footer">
+
+                <div class="operator-card">
+
+                    <div
+                        class="user-avatar"
+                        id="user-avatar"
+                    >
+                        A
+                    </div>
+
+
+                    <div class="operator-info">
+
+                        <strong id="current-user-name">
+                            Admin
+                        </strong>
+
+                        <span id="current-user-role">
+                            Administrator
+                        </span>
+
+                    </div>
+
+
+                    <span class="operator-arrow">
+                        ›
+                    </span>
+
+                </div>
+
+
+                <div class="security-line">
+
+                    <span></span>
+
+                </div>
+
+
+                <p class="security-text">
+                    SECURE. TRUSTED. VAULTORA.
+                </p>
+
+                <p class="copyright">
+                    © 2026 Vaultora Bank
+                </p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =====================================
+             MAIN CONTENT
+        ====================================== -->
+
+        <section class="main-content">
+
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div class="page-heading">
+
+                    <p
+                        class="eyebrow"
+                        id="page-eyebrow"
+                    >
+                        BANKING OPERATIONS
+                    </p>
+
+
+                    <h2 id="page-title">
+                        Operations Overview
+                    </h2>
+
+                </div>
+
+
+                <div class="topbar-actions">
+
+
+                    <!-- NOTIFICATIONS -->
+
+                    <button
+                        class="notification-button"
+                        type="button"
+                        aria-label="Notifications"
+                    >
+
+                        <span class="notification-icon">
+                            ♧
+                        </span>
+
+                        <span class="notification-dot"></span>
+
+                    </button>
+
+
+                    <!-- ROLE SELECTOR -->
+
+                    <div class="role-control">
+
+                        <div class="role-label">
+
+                            <span>
+                                Current role
+                            </span>
+
+                        </div>
+
+
+                  <select id="role-selector">
+
+    <option value="ADMIN">
+        Administrator
+    </option>
+
+    <option value="MAKER_A">
+        Maker A
+    </option>
+
+    <option value="MAKER_B">
+        Maker B
+    </option>
+
+    <option value="CHECKER_A">
+        Checker A
+    </option>
+
+    <option value="CHECKER_B">
+        Checker B
+    </option>
+
+</select>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+
+            <section
+                id="page-content"
+                class="page-content"
+            >
+
+                <!-- JavaScript renders pages here -->
+
+            </section>
+
+        </section>
+
+    </main>
+
+<!-- CUSTOM NOTIFICATION CONTAINER -->
+<div
+    id="notification-container"
+    class="notification-container"
+    aria-live="polite"
+>
+    <div
+        id="notification-box"
+        class="notification-box"
+    >
+        <span
+            id="notification-message"
+            class="notification-message"
+        ></span>
+    </div>
+</div>
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+<script src="js/constants.js"></script>
+<script src="js/utils.js"></script>
+
+<script src="js/api.js"></script>
+<script src="js/maker.js"></script>
+<script src="js/checker.js"></script>
+
+<script src="js/app.js"></script>
+</body>
+
+</html>
